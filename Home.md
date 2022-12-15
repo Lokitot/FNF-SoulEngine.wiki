@@ -31,3 +31,6 @@ EX:
 `Lokitot::lokitot::Main Programmer of Soul Engine::https://twitter.com/l0kit0t::FFFFFF`
 
 `Ney::ney::Composed the freaky menu theme::https://www.youtube.com/channel/UCqZ59PQjVb0Nuvp1lHpawSQ::00AF14`
+
+## TEXTURE ATLAS HELP:
+[Read about it here.](https://github.com/Smokey555/Flixel-TextureAtlas/blob/main/README.md)
