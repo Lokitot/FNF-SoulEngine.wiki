@@ -5,6 +5,9 @@ Welcome to the Soul Engine Official Wiki!
 Q: "I'm using the Downloaded Build, the Engine can't find an specific file!"    
 A: Make sure you've put the file inside mods/, not assets/
 
+Q: "It's this just a renamed copy of Psych Engine?"    
+A: This is just a fork with awesome stuff n' shit.
+
 Q: "How do i make a Custom Character?"    
 A: [Read this.](https://github.com/ShadowMario/FNF-PsychEngine/wiki/Creating-a-Character)
 
