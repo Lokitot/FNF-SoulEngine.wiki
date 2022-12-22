@@ -1,4 +1,6 @@
-Welcome to the Soul Engine Official Wiki!
+# Welcome to the Soul Engine Official Wiki!
+
+## Thanks to [CaptainBaldi](https://github.com/CaptainBaldi) for the Rewritten Wiki of Psych Engine
 
 # Frequently Asked Questions
 
