@@ -113,6 +113,10 @@ Exits the song.
 ### triggerEvent(event:String, v1:String, v2:String)
 Triggers an event.
 
+### setTheNeedOfValue3(true);
+To set it, first put this at the start of a event script, and you know what to do next.
+
 * `event` - Event name.
 * `v1` - Value 1.
 * `v2` - Value 2.
+* `v3` - Value 3. (Optional)
